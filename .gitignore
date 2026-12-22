@@ -1,0 +1,8 @@
+node_modules/
+# Runtime state, decision log and run records (may reveal wallet activity; never commit)
+data/
+# Secrets: keystores and env files
+*.keystore
+keystores/
+.env
+.env.*

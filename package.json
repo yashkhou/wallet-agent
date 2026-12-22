@@ -1,0 +1,47 @@
+{
+  "name": "wallet-agent",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "packageManager": "pnpm@10.33.2",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@hono/node-server": "^2.1.13",
+    "@x402/core": "2.35.0",
+    "@x402/evm": "2.35.0",
+    "@x402/fetch": "2.35.0",
+    "@x402/hono": "2.35.0",
+    "hono": "^4.13.28",
+    "viem": "2.58.15",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "tsx": "^4.23.16",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.77.0",
+    "vitest": "^5.1.2"
+  },
+  "description": "An AI agent with its own wallet on Base Sepolia, guarded by a spend-policy engine, that pays for data over x402.",
+  "scripts": {
+    "agent": "tsx src/cli.ts",
+    "seller": "tsx src/seller.ts",
+    "test": "vitest run --project unit",
+    "test:fork": "vitest run --project fork",
+    "test:live": "vitest run --project live",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "check": "tsc --noEmit && eslint . && vitest run --project unit",
+    "e2e:live": "tsx scripts/live-e2e.ts"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}

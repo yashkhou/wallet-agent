@@ -1,0 +1,19 @@
+{
+  "chainId": 84532,
+  "network": "eip155:84532",
+  "usdc": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+  "vault": "0x448e1ADc266FfFD257742d19e592cA0A4A4c585b",
+  "allowlist": {
+    "contracts": ["0x036CbD53842c5426634e7929541eC2318f3dCF7e", "0x448e1ADc266FfFD257742d19e592cA0A4A4c585b"],
+    "spenders": ["0x448e1ADc266FfFD257742d19e592cA0A4A4c585b"],
+    "recipients": ["0x8dC1e48534C193Ead11976B95C3f08984eB6D010"],
+    "payees": ["0x8dC1e48534C193Ead11976B95C3f08984eB6D010"]
+  },
+  "limits": {
+    "maxPerTxUsdc": "5",
+    "dailyCapUsdc": "25",
+    "minReserveUsdc": "1",
+    "approvalAboveUsdc": "3",
+    "maxPaymentUsdc": "0.05"
+  }
+}
